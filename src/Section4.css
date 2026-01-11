@@ -1,0 +1,17 @@
+.instruction>h3{
+    color: hsl(14, 45%, 36%);
+    
+}
+
+.instruction{
+    margin-top: 30px;
+      font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  border-bottom: 1px solid black;
+  font-style: normal;
+  padding-bottom: 20px;
+}
+.instruction>ol>li::marker{
+    color: hsl(332, 51%, 32%) ;
+    font-weight: bold;
+}

@@ -1,0 +1,12 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.inner{
+    width: 50%;
+    background-color: white;
+    border-radius: 1em;
+    padding: 2.5em 2em;
+    
+}

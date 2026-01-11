@@ -1,0 +1,40 @@
+h1{
+    font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: bold;
+
+}
+h3{
+    color: hsl(332, 51%, 32%);
+    font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+p{
+     font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  padding-top: 1em;
+}
+.sec2{
+    padding-top: 1em;
+}
+.prepare{
+    background-color: hsl(330, 100%, 98%);
+    padding: 20px;
+    margin-top: 1em;
+}
+li{
+    margin-left: 20px;
+    margin-top: 20px;
+    font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+strong{
+    font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
